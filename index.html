@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wok Unit | Fresh Healthy Bowls</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<section>
+    <nav class="navbar">
+        
+        <div  class="logo" >Wok Unit</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-extras">
+            <div class="search-container">
+                <input type="text" placeholder="Search for food...">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+</section>
+<section class="hero" img = './baground image restaurant.png'  id="home">
+        <div class="hero-content">
+            <div class="text-side">
+                <h3>Are You Hungry?</h3>
+                <h1>Don't Wait</h1>
+                <p>Let's start ordering food now. Experience the best spice blends in Indian food.</p>
+                <button class="cta-btn" onclick="location.href='#menu'">Check Out Menu</button>
+            </div>
+        </div>        
+    <div class="gallery-container">
+        <div class="main-img-display">
+                <img id="main-frame" src="./wok.1.png .png" alt="Featured Image">
+        </div>
+    </div>
+
+        <div class="thumbnails">
+            <img src="./wok.1.png .png" onclick="swapImage(this.src)" alt="Thumb1">
+            <img src="./wok.2.png" onclick="swapImage(this.src)" alt="Thumb 2">
+            <img src="./wok.3.png" onclick="swapImage(this.src)" alt="Thumb 3">
+            <img src="./wok.4.png" onclick="swapImage(this.src)" alt="Thumb 4">
+            <img src="./wok.5.png" onclick="swapImage(this.src)" alt="Thumb 5">
+            
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2>About Wok Unit</h2>
+            <p>We are here to serve you the most delicious Indian food. We believe in spices, not just the heat of chili.</p>
+            <p>We provide the best taste of spice blends you have ever experienced.</p>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <h2>Our Menu</h2>
+        <div class="food-grid">
+            <div class="food-card">
+                <img src="./tandoori.jpeg" alt="Tandoori chicken">
+                <p>Tandoori Chicken</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+            <div class="food-card">
+                <img src="./panner.tikka.webp" alt="Paneer Tikka">
+                <p>Paneer Tikka</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+            <div class="food-card">
+                <img src="./thangdi.keebab.jpg" alt="Tangdi Kebab">
+                <p>Tangdi Kebab</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+            <div class="food-card">
+                <img src="./Hara Bara kebab.jpg" alt="Hara Bara Kebab">
+                <p>Hara Bara Kebab</p>
+                <button class="order-btn">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><a href="#">Contact</a> | <a href="#">Privacy</a> | <a href="#">FAQ</a></p>
+        <p>&copy; 2026, Wok Unit</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
